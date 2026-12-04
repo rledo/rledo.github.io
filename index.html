@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Richard Ledo, P.E. | Technical sales leader and builder</title>
+<meta name="description" content="Portfolio of Richard Ledo, P.E.: AI-native technical sales leader in energy and infrastructure who builds his own tools with Claude Code.">
+<style>
+  :root {
+    --ink: #16202b; --muted: #5a6573; --line: #e3e7ec; --bg: #fbfbf9;
+    --card: #ffffff; --accent: #1f5f8b; --accent-soft: #e8f1f7;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, Helvetica, Arial, sans-serif;
+         color: var(--ink); background: var(--bg); line-height: 1.6; font-size: 17px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+  h1 { font-size: 40px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.5px; }
+  .role { font-size: 20px; color: var(--muted); margin: 0 0 20px; }
+  .lede { font-size: 18px; max-width: 680px; margin: 0 0 24px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn { display: inline-block; padding: 9px 16px; border: 1px solid var(--accent); border-radius: 8px; font-size: 15px; font-weight: 600; }
+  .btn.primary { background: var(--accent); color: #fff; }
+  .btn:hover { text-decoration: none; opacity: .9; }
+  section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); margin: 0 0 20px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 28px; }
+  .card h3 { font-size: 24px; margin: 0 0 6px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 600; color: var(--accent); background: var(--accent-soft);
+         padding: 3px 9px; border-radius: 999px; margin: 0 6px 6px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin: 20px 0; }
+  .grid h4 { margin: 0 0 4px; font-size: 15px; }
+  .grid p { margin: 0; font-size: 15px; color: var(--muted); }
+  ul.clean { padding-left: 20px; margin: 8px 0 0; }
+  ul.clean li { margin-bottom: 6px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; }
+  .stat b { display: block; font-size: 28px; color: var(--accent); line-height: 1.2; }
+  .stat span { font-size: 14px; color: var(--muted); }
+  .early a { display: inline-block; margin: 0 14px 8px 0; font-size: 15px; }
+  footer { padding: 32px 0 56px; color: var(--muted); font-size: 14px; }
+  @media (max-width: 600px) { h1 { font-size: 32px; } header { padding-top: 48px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Richard Ledo, P.E.</h1>
+  <p class="role">Technical sales leader in energy and infrastructure, and a builder</p>
+  <p class="lede">I've worked on both sides of the energy industry: first as a facilities and reliability engineer in oil and gas, now selling emerging construction and solar technology to EPCs and power producers. I use Claude Code to build the tools I wish existed, from sales workflows to engineering software.</p>
+  <div class="links">
+    <a class="btn primary" href="#featured">See the featured project</a>
+    <a class="btn" href="https://www.linkedin.com/in/richardledo">LinkedIn</a>
+    <a class="btn" href="mailto:Richard.V.Ledo@gmail.com">Email</a>
+  </div>
+</header>
+
+<section>
+  <h2>At a glance</h2>
+  <div class="stats">
+    <div class="stat"><b>$43M+</b><span>closed contracts across complex, multi-stakeholder energy deals</span></div>
+    <div class="stat"><b>12+ yrs</b><span>in oil and gas, utility-scale solar and construction tech</span></div>
+    <div class="stat"><b>P.E.</b><span>licensed Professional Engineer, Oklahoma</span></div>
+    <div class="stat"><b>AI-native</b><span>daily workflow and side projects built with Claude</span></div>
+  </div>
+</section>
+
+<section id="featured">
+  <h2>Featured project</h2>
+  <div class="card">
+    <h3>Hydrology Planning Platform</h3>
+    <div><span class="tag">React + TypeScript</span><span class="tag">Python + FastAPI</span><span class="tag">MapLibre GL</span><span class="tag">Built with Claude Code</span></div>
+    <p><b>The problem:</b> early site feasibility means stitching together elevation, wetland, soil and rainfall data, then running hand calculations before anyone knows if a site works. That's days of engineering time per site, and most of it is data gathering, not judgment.</p>
+    <p><b>What I built:</b> a web app where an engineer draws a site boundary and gets public terrain, wetlands, waterways, soils, design storms and floodplain context automatically, then runs runoff and flood screening for pre- and post-development conditions.</p>
+    <div class="grid">
+      <div><h4>Product calls</h4><p>One-county pilot, engineers only, PDF out to the reviewing agency. Room for a reviewer role later without a rebuild.</p></div>
+      <div><h4>Trust by design</h4><p>Every number comes from a published engineering method behind a swappable engine adapter. The AI writes code; it never estimates a value.</p></div>
+      <div><h4>Honest failure</h4><p>Unfinished engines fail with a clear error instead of a made-up result. Data falls back only to verified sources.</p></div>
+    </div>
+    <p style="margin-bottom:0">The code, architecture and full decision log are in a private repository. <a href="mailto:Richard.V.Ledo@gmail.com?subject=Hydrology%20Planning%20Platform%20code%20access">Request access &rarr;</a></p>
+  </div>
+</section>
+
+<section>
+  <h2>How I work with AI</h2>
+  <ul class="clean">
+    <li><b>Selling:</b> I run my day on Claude connected to Salesforce and Microsoft 365: email triage, call notes, contract tracking and proposal prep.</li>
+    <li><b>Building:</b> I steer Claude Code with a living spec (the project's CLAUDE.md) that records every product decision, so each session builds on the last.</li>
+    <li><b>Judgment stays human:</b> scope, method choices and review are mine. The AI speeds up the work; it doesn't make the engineering calls.</li>
+  </ul>
+</section>
+
+<section class="early">
+  <h2>Early work</h2>
+  <p style="margin-top:0;color:var(--muted);font-size:15px">freeCodeCamp front-end exercises from when I first learned to code.</p>
+  <a href="simple-calc-fcc/">Calculator</a>
+  <a href="randomquotegenerator/">Random quote generator</a>
+  <a href="simpleweatherapp/">Weather app</a>
+  <a href="wikisearch/">Wikipedia search</a>
+  <a href="twitchapi/">Twitch status</a>
+</section>
+
+<footer>Oklahoma City, OK &middot; <a href="mailto:Richard.V.Ledo@gmail.com">Richard.V.Ledo@gmail.com</a></footer>
+
+</div>
+</body>
+</html>
